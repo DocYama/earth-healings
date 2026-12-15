@@ -776,3 +776,12 @@ img { max-width: 100%; }
   .btn { transition: none; }
   .btn:hover { transform: none; }
 }
+
+/* ---------- Promo banner ---------- */
+.promo { background: var(--forest-900); padding: 3rem 1.25rem; }
+.promo-inner { max-width: 960px; margin: 0 auto; display: flex; gap: 2rem; align-items: center; flex-wrap: wrap; }
+.promo-photo { width: 220px; max-width: 60vw; border-radius: var(--radius); box-shadow: var(--shadow); border: 3px solid var(--gold); }
+.promo-text { flex: 1 1 300px; color: var(--parchment); }
+.promo-eyebrow { color: var(--gold); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; margin: 0 0 0.5rem; }
+.promo-text h2 { margin: 0 0 0.75rem; color: var(--cream); }
+.promo-text p { line-height: 1.55; }
